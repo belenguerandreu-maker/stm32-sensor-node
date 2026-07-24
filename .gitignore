@@ -1,0 +1,48 @@
+# ---------- STM32CubeIDE / Eclipse ----------
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+.metadata/
+RemoteSystemsTempFiles/
+.settings/
+
+# ---------- PlatformIO ----------
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ---------- Datos y capturas grandes ----------
+# Sube muestras pequeñas; los volcados largos, no
+data/raw/
+*.csv.gz
+*.mat
+*.sr
+
+# ---------- Sistema y editor ----------
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# ---------- Secretos ----------
+.env
+*.pem
